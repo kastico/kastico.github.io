@@ -26,3 +26,6 @@ pnpm-debug.log*
 # Obsidian vault config
 .obsidian/
 .vscode/
+
+# Hallmark sweep artifacts
+.hallmark/

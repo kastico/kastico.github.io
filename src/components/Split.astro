@@ -18,7 +18,7 @@ const full = await fullUrl(image);
   <div class="text"><slot /></div>
   <figure class="media">
     {typeof image === 'string'
-      ? <img src={image} alt={alt} loading="lazy" data-lightbox="page" data-full={full} />
+      ? <img src={image} alt={alt} loading="eager" fetchpriority="high" data-lightbox="page" data-full={full} />
       : <Image src={image} alt={alt} width={1000} data-lightbox="page" data-full={full} />}
     {caption && <figcaption class="caption">{caption}</figcaption>}
   </figure>
@@ -58,7 +58,6 @@ const full = await fullUrl(image);
     margin-top: 0.6rem;
     font-size: 0.72rem;
     font-style: italic;
-    letter-spacing: 0.04em;
     line-height: 1.4;
     text-align: center;
     color: var(--gray);

@@ -43,8 +43,7 @@ const getSlug = (p) => p.id.replace(/\.(md|mdx)$/, '');
 
   {projects.length > 0 ? (
     <div>
-      <span class="section-label" style="margin-bottom:1.5rem">Projects</span>
-      <div class="projects-grid">
+            <div class="projects-grid">
         {projects.map(project => (
           <a href={`/vaults/${vaultSlug}/${getSlug(project)}/`} class="project-card">
             {project.data.heroImage
@@ -68,4 +67,7 @@ const getSlug = (p) => p.id.replace(/\.(md|mdx)$/, '');
   ) : (
     <p style="color: var(--gray); padding: 3rem 0; border-top: 1px solid var(--border);">No projects yet.</p>
   )}
+<style>
+  .project-card-title { overflow-wrap: break-word; min-width: 0; }
+</style>
 </PageLayout>

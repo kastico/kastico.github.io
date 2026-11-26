@@ -60,25 +60,22 @@ const rest = sorted.filter(p => p !== pinnedPost).slice(0, 6);
     width: fit-content;
     margin: 0;
     text-align: center;
-    font-family: 'Orbitron', sans-serif;
+    font-family: var(--font-display-mark);
     font-weight: 700;
     font-size: var(--f);
     line-height: 0.9;
-    color: #c5ccd8;
+    color: var(--color-ink);
   }
 
   .hero-title em {
     display: block;
     margin-top: 0.32em;
-    font-family: 'Zen Dots', sans-serif;
+    font-family: var(--font-mark);
     font-style: normal;
     font-weight: 400;
     font-size: 0.444em;
     line-height: 0.66;
-    letter-spacing: 0.62em;
-    padding-left: 0.62em;
-    text-transform: uppercase;
-    color: #a688e8;
+    color: var(--color-mark);
   }
 
   .hero-copy .hero-desc {
@@ -115,11 +112,11 @@ const rest = sorted.filter(p => p !== pinnedPost).slice(0, 6);
     inset: -2rem 0 0 0;
     z-index: -2;
     background-image:
-      linear-gradient(rgba(166, 136, 232, 0.07) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(166, 136, 232, 0.07) 1px, transparent 1px);
+      linear-gradient(var(--color-mark-wash) 1px, transparent 1px),
+      linear-gradient(90deg, var(--color-mark-wash) 1px, transparent 1px);
     background-size: 3rem 3rem;
-    -webkit-mask-image: radial-gradient(ellipse 90% 60% at 50% 25%, #000 0%, transparent 75%);
-            mask-image: radial-gradient(ellipse 90% 60% at 50% 25%, #000 0%, transparent 75%);
+    -webkit-mask-image: radial-gradient(ellipse 90% 60% at 50% 25%, var(--color-mask) 0%, transparent 75%);
+            mask-image: radial-gradient(ellipse 90% 60% at 50% 25%, var(--color-mask) 0%, transparent 75%);
     pointer-events: none;
   }
 
@@ -132,13 +129,13 @@ const rest = sorted.filter(p => p !== pinnedPost).slice(0, 6);
     height: 0.45rem;
     margin-right: 0.6rem;
     border-radius: 50%;
-    background: #a688e8;
+    background: var(--color-mark);
     animation: hero-ping 2.4s ease-out infinite;
     vertical-align: middle;
   }
 
   @keyframes hero-ping {
-    0%        { box-shadow: 0 0 0 0 rgba(166, 136, 232, 0.55); }
+    0%        { box-shadow: 0 0 0 0 var(--color-mark-ring); }
     80%, 100% { box-shadow: 0 0 0 0.6rem rgba(166, 136, 232, 0); }
   }
 
@@ -149,7 +146,7 @@ const rest = sorted.filter(p => p !== pinnedPost).slice(0, 6);
     width: 2rem;
     height: 1px;
     margin: 0 auto 1rem;
-    background: rgba(166, 136, 232, 0.45);
+    background: var(--color-mark-fade);
   }
 
   /* linha de estatísticas */
@@ -158,20 +155,18 @@ const rest = sorted.filter(p => p !== pinnedPost).slice(0, 6);
     gap: 2rem;
     margin: 0;
     padding-top: 1rem;
-    border-top: 1px solid rgba(197, 204, 216, 0.12);
+    border-top: 1px solid var(--color-ink-line);
   }
   .hero-meta div { display: flex; flex-direction: column-reverse; gap: 0.2rem; }
   .hero-meta dt {
     font-size: 0.65rem;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
     opacity: 0.55;
   }
   .hero-meta dd {
     margin: 0;
-    font-family: 'Orbitron', sans-serif;
+    font-family: var(--font-display-mark);
     font-size: 1.25rem;
-    color: #c5ccd8;
+    color: var(--color-ink);
   }
 
   /* ===== mobile ===== */
@@ -199,8 +194,8 @@ const rest = sorted.filter(p => p !== pinnedPost).slice(0, 6);
   /* ===== desktop ===== */
   @media (min-width: 901px) {
     .hero::before {
-      -webkit-mask-image: radial-gradient(ellipse 70% 80% at 30% 40%, #000 0%, transparent 75%);
-              mask-image: radial-gradient(ellipse 70% 80% at 30% 40%, #000 0%, transparent 75%);
+      -webkit-mask-image: radial-gradient(ellipse 70% 80% at 30% 40%, var(--color-mask) 0%, transparent 75%);
+              mask-image: radial-gradient(ellipse 70% 80% at 30% 40%, var(--color-mask) 0%, transparent 75%);
     }
 
     .hero::after {
@@ -215,7 +210,7 @@ const rest = sorted.filter(p => p !== pinnedPost).slice(0, 6);
     .hero-copy .hero-desc::before { display: none; }
     .hero-copy .hero-desc {
       padding-left: 1rem;
-      border-left: 1px solid rgba(166, 136, 232, 0.35);
+      border-left: 1px solid var(--color-mark-line);
     }
 
     .hero-meta {
@@ -232,12 +227,11 @@ const rest = sorted.filter(p => p !== pinnedPost).slice(0, 6);
 </style>
 <section class="hero">
   <div class="hero-copy">
-    <span class="hero-label">Digital Shelter</span>
     <h1 class="hero-title">BUNKER<em>Labs</em></h1>
-    <p class="hero-desc">A place to store knowledge, projects, thoughts, and experiments. Code, design, music — collected with intent.</p>
+    <p class="hero-desc">A place for knowledge, projects, thoughts and experiments. Code, design, music.</p>
     <div class="hero-nav">
       <a href="/vaults" class="btn-primary">Explore Vaults</a>
-      <a href="/blog" class="btn-ghost">Read the Blog →</a>
+      <a href="/blog" class="btn-ghost">Read the Blog</a>
     </div>
     <dl class="hero-meta">
       <div><dt>Vaults</dt><dd>{allVaults.length}</dd></div>
@@ -255,7 +249,7 @@ const rest = sorted.filter(p => p !== pinnedPost).slice(0, 6);
     <div class="vault-strip-inner">
       <div class="vault-strip-label">
         <span>Vaults</span>
-        <a href="/vaults" class="vault-strip-all">View all →</a>
+        <a href="/vaults" class="vault-strip-all">View all</a>
       </div>
       <div class="vault-strip-list">
         {allVaults.map(vault => {
@@ -310,7 +304,7 @@ const rest = sorted.filter(p => p !== pinnedPost).slice(0, 6);
         ))}
       </div>
       <div class="home-all-link">
-        <a href="/blog" class="btn-ghost">All posts →</a>
+        <a href="/blog" class="btn-ghost">All posts</a>
       </div>
     </div>
 
@@ -318,8 +312,8 @@ const rest = sorted.filter(p => p !== pinnedPost).slice(0, 6);
       <div class="home-sidebar-block">
         <span class="home-sidebar-label">About</span>
         <p class="home-about">
-          <strong>Vaults</strong> — finished projects, organised by topic.<br /><br />
-          <strong>Blog</strong> — open notebook. Thoughts, experiments, work in progress.
+          <strong>Vaults</strong>: finished projects, organised by topic.<br /><br />
+          <strong>Blog</strong>: open notebook. Thoughts, experiments, work in progress.
         </p>
       </div>
       {popularTags.length > 0 && (

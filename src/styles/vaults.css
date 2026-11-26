@@ -37,7 +37,7 @@
 }
 
 .vault-row:hover {
-  background: #0d1015;
+  background: var(--color-surface-sunken);
 }
 
 .vault-row:hover .vault-row-title {
@@ -52,9 +52,7 @@
   padding-top: 2.5rem;
   font-size: 0.72rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
   color: var(--border);
-  text-transform: uppercase;
   border-right: 1px solid var(--border);
 }
 
@@ -123,12 +121,11 @@
   color: var(--gray-light);
   letter-spacing: -0.03em;
   line-height: 1;
+  font-variant-numeric: tabular-nums;
 }
 
 .vault-stat-label {
   font-size: 0.68rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--gray);
 }
 
@@ -205,6 +202,7 @@
 }
 
 .project-card-placeholder {
+  color: var(--color-ink);
   width: 100%;
   aspect-ratio: 16 / 9;
   background: var(--card-bg);
@@ -216,6 +214,8 @@
 }
 
 .project-card-title {
+  overflow-wrap: break-word;
+  min-width: 0;
   font-size: 1rem;
   font-weight: 700;
   color: var(--gray-light);
@@ -287,7 +287,7 @@
 
 .link-btn.primary {
   background: var(--accent);
-  color: #fff;
+  color: var(--color-paper);
   border: 1px solid var(--accent);
 }
 
@@ -295,7 +295,7 @@
   background: var(--accent-light);
   border-color: var(--accent-light);
   text-decoration: none;
-  color: #fff;
+  color: var(--background);
 }
 
 .link-btn.ghost {

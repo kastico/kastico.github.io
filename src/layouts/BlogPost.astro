@@ -41,18 +41,15 @@ const fmt = (d: Date) =>
 
     <div class="post-byline">
       <span>By <strong>{author}</strong></span>
-      <span class="sep">·</span>
       <time datetime={pubDate.toISOString()}>{fmt(pubDate)}</time>
       {readingTime && (
         <>
-          <span class="sep">·</span>
-          <span>{readingTime} min read</span>
+              <span>{readingTime} min read</span>
         </>
       )}
       {updatedDate && (
         <>
-          <span class="sep">·</span>
-          <span>Updated <time datetime={updatedDate.toISOString()}>{fmt(updatedDate)}</time></span>
+              <span>Updated <time datetime={updatedDate.toISOString()}>{fmt(updatedDate)}</time></span>
         </>
       )}
     </div>

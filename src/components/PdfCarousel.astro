@@ -9,7 +9,7 @@ const { src, maxWidth = '900px', height = 'min(75vh, 650px)' } = Astro.props;
 
 <div class="pdf-carousel" data-src={src} style={`--pdf-max-width:${maxWidth};--pdf-height:${height};`} tabindex="0">
   <div class="stage">
-    <canvas class="main-canvas"></canvas>
+    <canvas class="main-canvas" aria-hidden="true"></canvas>
     <button class="nav prev" aria-label="Página anterior">
       <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7" /></svg>
     </button>
@@ -21,7 +21,7 @@ const { src, maxWidth = '900px', height = 'min(75vh, 650px)' } = Astro.props;
     </button>
   </div>
   <div class="bar">
-    <span class="counter"><span class="cur">1</span> / <span class="total">–</span></span>
+    <span class="counter"><span class="cur">1</span> / <span class="total">0</span></span>
   </div>
 
   <dialog class="lb" aria-label="Página em ecrã inteiro">
@@ -31,7 +31,7 @@ const { src, maxWidth = '900px', height = 'min(75vh, 650px)' } = Astro.props;
     <button class="lb-btn lb-prev" aria-label="Página anterior">
       <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7" /></svg>
     </button>
-    <canvas class="lb-canvas"></canvas>
+    <canvas class="lb-canvas" aria-hidden="true"></canvas>
     <button class="lb-btn lb-next" aria-label="Página seguinte">
       <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7" /></svg>
     </button>
@@ -178,14 +178,14 @@ const { src, maxWidth = '900px', height = 'min(75vh, 650px)' } = Astro.props;
     height: var(--pdf-height);
     display: grid;
     place-items: center;
-    background: rgb(0 0 0 / 0.25);
+    background: var(--color-shade-25);
     border-radius: 8px;
     overflow: hidden;
   }
   .main-canvas {
     display: block;
     margin: 0;
-    box-shadow: 0 8px 30px rgb(0 0 0 / 0.35);
+    box-shadow: 0 8px 30px var(--color-shade-35);
     cursor: zoom-in;
   }
   .nav,
@@ -196,8 +196,8 @@ const { src, maxWidth = '900px', height = 'min(75vh, 650px)' } = Astro.props;
     border-radius: 50%;
     display: grid;
     place-items: center;
-    background: rgb(0 0 0 / 0.55);
-    color: #fff;
+    background: var(--color-shade-55);
+    color: var(--color-paper);
     cursor: pointer;
     transition: background 0.2s, opacity 0.2s;
   }
@@ -216,8 +216,8 @@ const { src, maxWidth = '900px', height = 'min(75vh, 650px)' } = Astro.props;
   .nav svg,
   .expand svg { display: block; }
   .nav:hover:not(:disabled),
-  .expand:hover { background: rgb(0 0 0 / 0.8); }
-  .nav:disabled { opacity: 0.25; cursor: default; }
+  .expand:hover { background: var(--color-shade-80); }
+  .nav:disabled { opacity: 0.25; cursor: not-allowed; background: var(--color-shade-25); }
   .prev { left: 0.75rem; }
   .next { right: 0.75rem; }
   .bar {
@@ -231,6 +231,6 @@ const { src, maxWidth = '900px', height = 'min(75vh, 650px)' } = Astro.props;
   .lb-canvas {
     display: block;
     margin: 0;
-    box-shadow: 0 8px 40px rgb(0 0 0 / 0.5);
+    box-shadow: 0 8px 40px var(--color-shade-55);
   }
 </style>

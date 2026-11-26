@@ -19,7 +19,7 @@ const style = [color && `--c:${color}`, bg && `--callout-fill:${bg}`].filter(Boo
 
 <style>
   .callout {
-    --c: var(--callout-note, #378add);
+    --c: var(--callout-note, var(--color-info));
     --callout-fill: var(--callout-note-bg, color-mix(in srgb, var(--c) 10%, var(--card-bg, transparent)));
     margin: 1.5rem 0;
     padding: 1rem 1.25rem;
@@ -31,11 +31,11 @@ const style = [color && `--c:${color}`, bg && `--callout-fill:${bg}`].filter(Boo
     line-height: 1.6;
   }
   .callout[data-type='idea'] {
-    --c: var(--callout-idea, #1d9e75);
+    --c: var(--callout-idea, var(--color-success));
     --callout-fill: var(--callout-idea-bg, color-mix(in srgb, var(--c) 10%, var(--card-bg, transparent)));
   }
   .callout[data-type='warning'] {
-    --c: var(--callout-warning, #ba7517);
+    --c: var(--callout-warning, var(--color-warning));
     --callout-fill: var(--callout-warning-bg, color-mix(in srgb, var(--c) 10%, var(--card-bg, transparent)));
   }
 
@@ -44,8 +44,6 @@ const style = [color && `--c:${color}`, bg && `--callout-fill:${bg}`].filter(Boo
     margin-bottom: 0.35rem;
     font-size: 0.7rem;
     font-weight: 700;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
     color: var(--c);
   }
   .callout-body :global(> :first-child) { margin-top: 0; }

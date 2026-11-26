@@ -7,6 +7,9 @@ const { title, description, body } = Astro.props;
 
 <html lang="pt">
   <head>
+    <style is:global>
+      html, body { overflow-x: clip; }
+    </style>
     <style>
       main {
         width: calc(100% - 2em);
@@ -27,6 +30,7 @@ const { title, description, body } = Astro.props;
         line-height: 1;
       }
       .title h1 {
+        text-wrap: balance;
         margin: 0 0 0.5em 0;
       }
     </style>

@@ -34,8 +34,6 @@
 
 .blog-sidebar-label {
   font-size: 0.65rem;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--gray);
   display: block;
   margin-bottom: 0.75rem;
@@ -55,6 +53,8 @@
 }
 
 .filter-list-btn {
+  white-space: nowrap;
+  min-height: 44px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -102,6 +102,7 @@
 }
 
 .filter-overflow-toggle {
+  white-space: nowrap;
   background: none;
   border: 1px solid var(--border);
   border-radius: 4px;
@@ -260,6 +261,7 @@
 }
 
 .blog-card-placeholder {
+  color: var(--color-ink);
   width: 100%;
   aspect-ratio: 3 / 2;
   background: var(--card-bg);
@@ -337,14 +339,14 @@
 
 .mag-feat-eyebrow {
   font-size: 0.7rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
   color: var(--accent-light);
   display: block;
   margin-bottom: 0.6rem;
 }
 
 .mag-feat-title {
+  overflow-wrap: break-word;
+  min-width: 0;
   font-size: 1.6rem;
   font-weight: 700;
   letter-spacing: -0.02em;
@@ -376,8 +378,6 @@
 
 .mag-side-label {
   font-size: 0.65rem;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--gray);
   display: block;
   margin-bottom: 0.75rem;
@@ -534,8 +534,6 @@
 
 .toc-label {
   font-size: 0.65rem;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--gray);
   display: block;
   margin-bottom: 0.6rem;
@@ -621,6 +619,8 @@
   }
 
   .filter-list-btn {
+  white-space: nowrap;
+  min-height: 44px;
     border: 1px solid var(--border);
     border-radius: 3px;
     padding: 0.3rem 0.65rem;

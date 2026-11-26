@@ -2,20 +2,20 @@
 export const tagConfig = {
   // Tags de tecnologia
   'javascript': { color: '#f7df1e', bgColor: 'rgba(247, 223, 30, 0.1)', textColor: '#f7df1e' },
-  'typescript': { color: '#3178c6', bgColor: 'rgba(49, 120, 198, 0.1)', textColor: '#3178c6' },
+  'typescript': { color: '#3178c6', bgColor: 'rgba(49, 120, 198, 0.1)', textColor: '#4182cb' },
   'react': { color: '#61dafb', bgColor: 'rgba(97, 218, 251, 0.1)', textColor: '#61dafb' },
   'astro': { color: '#ff5d01', bgColor: 'rgba(255, 93, 1, 0.1)', textColor: '#ff5d01' },
-  'nextjs': { color: '#000000', bgColor: 'rgba(0, 0, 0, 0.1)', textColor: '#000000' },
+  'nextjs': { color: '#000000', bgColor: 'rgba(0, 0, 0, 0.1)', textColor: '#84828a' },
   'nodejs': { color: '#339933', bgColor: 'rgba(51, 153, 51, 0.1)', textColor: '#339933' },
-  'python': { color: '#3776ab', bgColor: 'rgba(55, 118, 171, 0.1)', textColor: '#3776ab' },
-  'css': { color: '#1572b6', bgColor: 'rgba(21, 114, 182, 0.1)', textColor: '#1572b6' },
+  'python': { color: '#3776ab', bgColor: 'rgba(55, 118, 171, 0.1)', textColor: '#4e85b5' },
+  'css': { color: '#1572b6', bgColor: 'rgba(21, 114, 182, 0.1)', textColor: '#3986c2' },
   'tailwind': { color: '#06b6d4', bgColor: 'rgba(6, 182, 212, 0.1)', textColor: '#06b6d4' },
   'sass': { color: '#cc6699', bgColor: 'rgba(204, 102, 153, 0.1)', textColor: '#cc6699' },
   
   // Tags de categorias
-  'webdev': { color: '#8a63d2', bgColor: 'rgba(138, 99, 210, 0.1)', textColor: '#8a63d2' },
-  'frontend': { color: '#6e3ebb', bgColor: 'rgba(110, 62, 187, 0.1)', textColor: '#6e3ebb' },
-  'backend': { color: '#4a2a8c', bgColor: 'rgba(74, 42, 140, 0.1)', textColor: '#4a2a8c' },
+  'webdev': { color: '#8a63d2', bgColor: 'rgba(138, 99, 210, 0.1)', textColor: '#906cd5' },
+  'frontend': { color: '#6e3ebb', bgColor: 'rgba(110, 62, 187, 0.1)', textColor: '#916dcd' },
+  'backend': { color: '#4a2a8c', bgColor: 'rgba(74, 42, 140, 0.1)', textColor: '#8b76b8' },
   'fullstack': { color: '#9f8be0', bgColor: 'rgba(159, 139, 224, 0.1)', textColor: '#9f8be0' },
   'mobile': { color: '#ff6b6b', bgColor: 'rgba(255, 107, 107, 0.1)', textColor: '#ff6b6b' },
   'desktop': { color: '#4ecdc4', bgColor: 'rgba(78, 205, 196, 0.1)', textColor: '#4ecdc4' },
@@ -25,7 +25,7 @@ export const tagConfig = {
   'in-progress': { color: '#eab308', bgColor: 'rgba(234, 179, 8, 0.1)', textColor: '#eab308' },
   'planning': { color: '#f59e0b', bgColor: 'rgba(245, 158, 11, 0.1)', textColor: '#f59e0b' },
   'on-hold': { color: '#ef4444', bgColor: 'rgba(239, 68, 68, 0.1)', textColor: '#ef4444' },
-  'experimental': { color: '#8b5cf6', bgColor: 'rgba(139, 92, 246, 0.1)', textColor: '#8b5cf6' },
+  'experimental': { color: '#8b5cf6', bgColor: 'rgba(139, 92, 246, 0.1)', textColor: '#8f62f6' },
   
   // Tags de conteúdo
   'tutorial': { color: '#3b82f6', bgColor: 'rgba(59, 130, 246, 0.1)', textColor: '#3b82f6' },
@@ -44,12 +44,12 @@ export const tagConfig = {
   'creative': { color: '#f59e0b', bgColor: 'rgba(245, 158, 11, 0.1)', textColor: '#f59e0b' },
   
   // Tags gerais
-  'misc': { color: '#6b7280', bgColor: 'rgba(107, 114, 128, 0.1)', textColor: '#6b7280' },
+  'misc': { color: '#6b7280', bgColor: 'rgba(107, 114, 128, 0.1)', textColor: '#797f8d' },
   'introduction': { color: '#9ca3af', bgColor: 'rgba(156, 163, 175, 0.1)', textColor: '#9ca3af' },
-  'update': { color: '#6b7280', bgColor: 'rgba(107, 114, 128, 0.1)', textColor: '#6b7280' },
+  'update': { color: '#6b7280', bgColor: 'rgba(107, 114, 128, 0.1)', textColor: '#797f8d' },
   
   // Fallback para tags não definidas
-  'default': { color: '#8a63d2', bgColor: 'rgba(138, 99, 210, 0.1)', textColor: '#8a63d2' }
+  'default': { color: '#8a63d2', bgColor: 'rgba(138, 99, 210, 0.1)', textColor: '#906cd5' }
 } as const;// Tipo para as configurações de tag
 export type TagConfig = typeof tagConfig;
 export type TagName = keyof TagConfig;

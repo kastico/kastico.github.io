@@ -14,7 +14,7 @@ const group = `ss-${Math.random().toString(36).slice(2, 8)}`;
     <div class="track">
       {images.map((src, n) => (
         <div class="slide">
-          <img src={src} alt={`${alt} ${n + 1}`} loading="lazy" data-lightbox={group} data-full={src} />
+          <img src={src} alt={`${alt} ${n + 1}`} loading="eager" fetchpriority="high" data-lightbox={group} data-full={src} />
         </div>
       ))}
     </div>
@@ -71,7 +71,7 @@ const group = `ss-${Math.random().toString(36).slice(2, 8)}`;
   .stage {
     position: relative;
     height: var(--ss-height);
-    background: rgb(0 0 0 / 0.25);
+    background: var(--color-shade-25);
     border-radius: var(--radius-media, 8px);
     overflow: hidden;
   }
@@ -106,13 +106,13 @@ const group = `ss-${Math.random().toString(36).slice(2, 8)}`;
     padding: 0;
     border: 0;
     border-radius: 50%;
-    background: rgb(0 0 0 / 0.55);
-    color: #fff;
+    background: var(--color-shade-55);
+    color: var(--color-paper);
     cursor: pointer;
     transition: background 0.2s, opacity 0.2s;
   }
-  .nav:hover:not(:disabled) { background: rgb(0 0 0 / 0.8); }
-  .nav:disabled { opacity: 0.25; cursor: default; }
+  .nav:hover:not(:disabled) { background: var(--color-shade-80); }
+  .nav:disabled { opacity: 0.25; cursor: not-allowed; background: var(--color-shade-25); }
   .prev { left: 0.75rem; }
   .next { right: 0.75rem; }
   .bar {

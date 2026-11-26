@@ -20,7 +20,6 @@ const rest = sorted.filter(p => p !== featured);
           ? <Image src={featured.data.heroImage} alt={featured.data.title} class="mag-feat-img" width={800} height={400} />
           : <div class="mag-feat-placeholder"></div>
         }
-        <span class="mag-feat-eyebrow">{pinned ? 'Pinned' : 'Latest'}</span>
         <h2 class="mag-feat-title">{featured.data.title}</h2>
         {featured.data.description && <p class="mag-feat-desc">{featured.data.description}</p>}
         <div class="mag-feat-meta">
@@ -66,3 +65,7 @@ const rest = sorted.filter(p => p !== featured);
     ))}
   </div>
 </div>
+<style>
+  .filter-overflow-toggle, .filter-list-btn { white-space: nowrap; }
+  .mag-feat-title { overflow-wrap: break-word; min-width: 0; }
+</style>

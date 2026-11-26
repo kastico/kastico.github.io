@@ -55,7 +55,7 @@ const getSlug = (p) => getPostSlug(p.id);
       display: block;
       transition: background 0.15s;
     }
-    .post-card:hover { background: #12161c; }
+    .post-card:hover { background: var(--color-surface-hover); }
     .post-card:hover .card-title { color: var(--accent-light); }
 
     .card-img {
@@ -92,8 +92,6 @@ const getSlug = (p) => getPostSlug(p.id);
       font-size: 0.75rem;
       color: var(--gray);
       text-decoration: none;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
       display: block;
       margin-bottom: 2rem;
     }

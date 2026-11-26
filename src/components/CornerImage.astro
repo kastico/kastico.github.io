@@ -49,7 +49,7 @@ const hideCss = `@media (max-width:${hide}px){.${id}{display:none!important}}`;
 <style is:inline set:html={hideCss}></style>
 <div class:list={['corner-image', id, corner, { fixed }]} style={style} aria-hidden={alt ? undefined : 'true'}>
   {typeof image === 'string'
-    ? <img src={image} alt={alt} loading="lazy" />
+    ? <img src={image} alt={alt} loading="eager" fetchpriority="high" />
     : <Image src={image} alt={alt} />}
 </div>
 
@@ -59,7 +59,7 @@ const hideCss = `@media (max-width:${hide}px){.${id}{display:none!important}}`;
     z-index: -1;               /* sempre atrás do conteúdo */
     pointer-events: none;      /* nunca apanha cliques */
     /* cresce com o ecrã a partir de --hide, até ao tamanho máximo --size */
-    width: clamp(0px, calc((100vw - var(--hide)) * var(--shrink)), var(--size));
+    width: clamp(0px, calc((100% - var(--hide)) * var(--shrink)), var(--size));
     opacity: var(--op);
     transform: translate(var(--x), var(--y)) rotate(var(--rot));
   }

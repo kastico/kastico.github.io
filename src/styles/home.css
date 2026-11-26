@@ -12,8 +12,6 @@
 
 .hero-label {
   font-size: 0.7rem;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--accent-light);
   display: block;
   margin-bottom: 1.5rem;
@@ -73,7 +71,7 @@
 
 .btn-primary {
   background: var(--accent);
-  color: #fff;
+  color: var(--color-paper);
   padding: 0.55rem 1.25rem;
   border-radius: 4px;
   font-size: 0.85rem;
@@ -84,11 +82,15 @@
 
 .btn-primary:hover {
   background: var(--accent-light);
+  color: var(--background);
   text-decoration: none;
-  color: #fff;
+  color: var(--color-paper);
 }
 
 .btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--gray);
   font-size: 0.85rem;
   text-decoration: none;
@@ -126,8 +128,6 @@
 
 .vault-strip-label span {
   font-size: 0.65rem;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--gray);
 }
 
@@ -168,7 +168,7 @@
 }
 
 .vault-strip-item:hover {
-  background: rgba(124, 92, 191, 0.05);
+  background: var(--color-accent-faint);
 }
 
 .vault-strip-item:hover .vault-strip-name {
@@ -259,8 +259,6 @@
 
 .home-grid-pinned-badge {
   font-size: 0.65rem;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
   color: var(--accent-light);
 }
 
@@ -312,8 +310,6 @@
 
 .home-sidebar-label {
   font-size: 0.65rem;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--gray);
   display: block;
   margin-bottom: 0.75rem;

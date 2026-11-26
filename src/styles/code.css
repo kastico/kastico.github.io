@@ -1,6 +1,6 @@
 .code-frame {
   margin: 1.5rem 0;
-  border: 0.5px solid var(--border, rgb(255 255 255 / 0.15));
+  border: 0.5px solid var(--border, var(--color-white-15));
   border-radius: 8px;
   overflow: hidden;
 }
@@ -8,14 +8,14 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 6px 8px 6px 14px;
+  padding: 8px 8px 8px 16px;
   font-size: 0.8rem;
-  background: rgb(255 255 255 / 0.05);
-  border-bottom: 0.5px solid var(--border, rgb(255 255 255 / 0.15));
+  background: var(--color-white-05);
+  border-bottom: 0.5px solid var(--border, var(--color-white-15));
 }
 .code-title { font-family: ui-monospace, monospace; opacity: 0.75; }
 .code-copy {
-  padding: 3px 10px;
+  padding: 4px 12px;
   font-size: 0.78rem;
   color: inherit;
   background: transparent;
